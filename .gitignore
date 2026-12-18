@@ -1,0 +1,14 @@
+# Dependencias (NO subir a GitHub)
+node_modules/
+
+# Compilacion local
+dist/
+dist-ssr/
+
+# Archivos del sistema y logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.env
+.env.local
